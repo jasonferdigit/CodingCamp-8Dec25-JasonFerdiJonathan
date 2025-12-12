@@ -1,0 +1,149 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1f2937; /* Dark background */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #374151; /* Card background */
+    padding: 2rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 700px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 2rem;
+}
+
+/* Input Section Styles */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #4b5563;
+    background-color: #1f2937;
+    color: white;
+    outline: none;
+}
+
+#task-input {
+    flex-grow: 1; /* Takes up remaining space */
+}
+
+/* Button Styles */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    padding: 10px 15px;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.btn-primary {
+    background-color: #8b5cf6; /* Purple color */
+    color: white;
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.btn-danger {
+    background-color: #ef4444; /* Red color */
+    color: white;
+    font-size: 0.9rem;
+}
+
+.btn-success {
+    background-color: #10b981; /* Green color */
+    color: white;
+    margin-right: 5px;
+}
+
+.btn-delete {
+    background-color: #dc2626;
+    color: white;
+}
+
+/* Action Section Styles */
+.action-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+select {
+    padding: 8px 12px;
+    background-color: #4b5563;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #4b5563;
+}
+
+th {
+    color: #9ca3af;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+/* Status Badge Styles */
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.status-pending {
+    background-color: #f59e0b;
+    color: black;
+}
+
+.status-completed {
+    background-color: #10b981;
+    color: white;
+    text-decoration: line-through; /* Strikethrough for completed text logic if desired */
+}
+
+/* Empty State */
+.empty-message {
+    text-align: center;
+    padding: 20px;
+    color: #9ca3af;
+    display: none; /* Hidden by default */
+}
